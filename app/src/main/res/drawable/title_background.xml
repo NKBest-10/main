@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- พื้นหลังไล่สี -->
+    <gradient
+        android:startColor="#FF9900"
+        android:endColor="#D84315"
+        android:angle="90" />
+
+    <!-- มุมโค้ง -->
+    <corners android:radius="16dp" />
+
+    <!-- ขอบ -->
+    <stroke
+        android:width="2dp"
+        android:color="#000000" />
+
+    <!-- ระยะห่างข้างใน -->
+    <padding
+        android:left="12dp"
+        android:top="8dp"
+        android:right="12dp"
+        android:bottom="8dp"/>
+</shape>
